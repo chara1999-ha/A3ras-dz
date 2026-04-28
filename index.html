@@ -1,0 +1,174 @@
+<p>&lt;!******* html&gt;</p>
+<p>&lt;html lang=&quot;en&quot;&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+<p>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+<p>&lt;title&gt;Responsive Facebook UI&lt;/title&gt;</p>
+<p>&lt;style&gt;</p>
+<p>* {</p>
+<p>&nbsp; margin: 0;</p>
+<p>&nbsp; padding: 0;</p>
+<p>&nbsp; box-sizing: border-box;</p>
+<p>&nbsp; font-family: Arial, sans-serif;</p>
+<p>}</p>
+<p>body {</p>
+<p>&nbsp; background: #f0f2f5;</p>
+<p>}</p>
+<p>/* ********* */</p>
+<p>.main {</p>
+<p>&nbsp; display: flex;</p>
+<p>&nbsp; flex-direction: column;</p>
+<p>&nbsp; align-items: center;</p>
+<p>&nbsp; justify-content: center;</p>
+<p>&nbsp; height: 100vh;</p>
+<p>}</p>
+<p>/* Top banner */</p>
+<p>.p1 {</p>
+<p>&nbsp; background: #E6E0C3;</p>
+<p>&nbsp; width: 100%;</p>
+<p>&nbsp; text-align: center;</p>
+<p>&nbsp; padding: 10px;</p>
+<p>&nbsp; font-size: 14px;</p>
+<p>&nbsp; color: #091B63;</p>
+<p>}</p>
+<p>/* Card */</p>
+<p>.card {</p>
+<p>&nbsp; background: white;</p>
+<p>&nbsp; width: 100%;</p>
+<p>&nbsp; max-width: 380px;</p>
+<p>&nbsp; padding: 20px;</p>
+<p>&nbsp; margin-top: 20px;</p>
+<p>&nbsp; border-radius: 10px;</p>
+<p>&nbsp; box-shadow: 0 2px 10px rgba(0,0,0,0.1);</p>
+<p>&nbsp; text-align: center;</p>
+<p>}</p>
+<p>/* **** */</p>
+<p>.logo {</p>
+<p>&nbsp; color: #1877f2;</p>
+<p>&nbsp; font-size: 28px;</p>
+<p>&nbsp; font-weight: bold;</p>
+<p>&nbsp; margin-bottom: 15px;</p>
+<p>}</p>
+<p>/* Inputs */</p>
+<p>input {</p>
+<p>&nbsp; width: 100%;</p>
+<p>&nbsp; padding: 12px;</p>
+<p>&nbsp; margin: 6px 0;</p>
+<p>&nbsp; border-radius: 6px;</p>
+<p>&nbsp; border: 1px ***** #ddd;</p>
+<p>&nbsp; font-size: 15px;</p>
+<p>}</p>
+<p>/* Login ****** */</p>
+<p>#login {</p>
+<p>&nbsp; width: 100%;</p>
+<p>&nbsp; padding: 12px;</p>
+<p>&nbsp; background: #1877f2;</p>
+<p>&nbsp; color: white;</p>
+<p>&nbsp; font-size: 16px;</p>
+<p>&nbsp; font-weight: bold;</p>
+<p>&nbsp; border: none;</p>
+<p>&nbsp; border-radius: 6px;</p>
+<p>&nbsp; margin-top: 10px;</p>
+<p>}</p>
+<p>/* Links */</p>
+<p>a {</p>
+<p>&nbsp; display: block;</p>
+<p>&nbsp; margin: 12px 0;</p>
+<p>&nbsp; font-size: 14px;</p>
+<p>&nbsp; color: #1877f2;</p>
+<p>&nbsp; text-decoration: none;</p>
+<p>}</p>
+<p>/* ******* */</p>
+<p>.or {</p>
+<p>&nbsp; display: flex;</p>
+<p>&nbsp; align-items: center;</p>
+<p>&nbsp; margin: 2*** 0;</p>
+<p>}</p>
+<p>.or div {</p>
+<p>&nbsp; flex: 1;</p>
+<p>&nbsp; height: 1px;</p>
+<p>&nbsp; background: #ccc;</p>
+<p>}</p>
+<p>.or span {</p>
+<p>&nbsp; margin: 0 10px;</p>
+<p>&nbsp; font-size: 13px;</p>
+<p>&nbsp; color: #666;</p>
+<p>}</p>
+<p>/* ****** ******* */</p>
+<p>#CNA {</p>
+<p>&nbsp; width: 100%;</p>
+<p>&nbsp; padding: 10px;</p>
+<p>&nbsp; background: #42b72a;</p>
+<p>&nbsp; color: white;</p>
+<p>&nbsp; font-weight: bold;</p>
+<p>&nbsp; border: none;</p>
+<p>&nbsp; border-radius: 6px;</p>
+<p>}</p>
+<p>/* Footer */</p>
+<p>.footer {</p>
+<p>&nbsp; margin-top: 20px;</p>
+<p>&nbsp; text-align: center;</p>
+<p>&nbsp; font-size: 12px;</p>
+<p>&nbsp; color: #777;</p>
+<p>}</p>
+<p>/* Responsive ***** */</p>
+<p>@media (max-width: 400px) {</p>
+<p>&nbsp; .card {</p>
+<p>&nbsp; &nbsp; margin: 10px;</p>
+<p>&nbsp; }</p>
+<p>}</p>
+<p>&lt;/style&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&lt;div class=&quot;main&quot;&gt;</p>
+<p>&nbsp; &lt;div class=&quot;p1&quot;&gt;Get Facebook *** Android and browse faster.&lt;/div&gt;</p>
+<p>&nbsp; &lt;div class=&quot;card&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;logo&quot;&gt;facebook&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;input type=&quot;email&quot; placeholder=&quot;Mobile number or email&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;input type=&quot;password&quot; placeholder=&quot;Password&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;button id=&quot;login&quot;&gt;Log in&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &lt;a href=&quot;#&quot;&gt;Forgotten password?&lt;/a&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;or&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;span&gt;or&lt;/span&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &lt;div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;****** id=&quot;CNA&quot;&gt;Create new account&lt;/button&gt;</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &lt;div class=&quot;footer&quot;&gt;</p>
+<p>&nbsp; &nbsp; **** &copy; 2026</p>
+<p>&nbsp; &lt;/div&gt;</p>
+<p>&lt;/div&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
+<div style="color: red">Word to HTML trial - please <a href="https://wordtohtml.net/site/payment">Go PRO</a> to get whole HTML.</div>
